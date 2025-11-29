@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - MATHBAC PRO</title>
+    <style>
+        :root {
+            --primary-color: #0277BD; /* Bleu du thème */
+            --secondary-color: #80D8FF; /* Cyan */
+            --text-color: #333;
+            --bg-color: #F5F7FA;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 20px;
+        }
+
+        /* Style pour l'image icon.png */
+        .app-icon-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 22px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+        
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 15px;
+        }
+
+        p, ul {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .update-date {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #888;
+            margin-top: 50px;
+            font-style: italic;
+        }
+
+        .contact-box {
+            background-color: #E1F5FE;
+            border: 1px solid #B3E5FC;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-box strong {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .contact-box a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 25px;
+            }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="icon.png" alt="Logo MATHBAC" class="app-icon-img">
+            <h1>Politique de Confidentialité</h1>
+            <p>Application <strong>MATHBAC PRO</strong></p>
+        </header>
+
+        <p>
+            Merci d'utiliser <strong>MATHBAC PRO</strong>. Cette application a été conçue pour aider les lycéens à préparer leur Baccalauréat en mathématiques.
+            Votre vie privée est importante pour <strong>SASTOUKADIGITAL</strong>. Cette politique de confidentialité explique comment nous gérons vos informations.
+        </p>
+
+        <h2>1. Collecte de données</h2>
+        <p>
+            <strong>MATHBAC PRO</strong> est conçue pour fonctionner principalement de manière locale sur votre appareil.
+        </p>
+        <ul>
+            <li><strong>Données personnelles :</strong> Nous ne collectons, ne stockons, ni ne partageons aucune donnée personnelle identifiable (nom, adresse, localisation) sur nos serveurs.</li>
+            <li><strong>Données académiques :</strong> Les calculs effectués via la calculatrice ou le traceur de fonctions sont traités instantanément sur la mémoire de votre appareil et ne sont jamais transmis à des tiers.</li>
+        </ul>
+
+        <h2>2. Achats intégrés (In-App Purchases)</h2>
+        <p>
+            L'application propose une version "Premium" via des achats intégrés pour débloquer les corrigés d'exercices et d'annales.
+        </p>
+        <ul>
+            <li>Ces transactions sont entièrement gérées et sécurisées par le <strong>Google Play Store</strong>.</li>
+            <li><strong>SASTOUKADIGITAL</strong> n'a jamais accès à vos informations financières (numéro de carte bancaire, compte bancaire).</li>
+            <li>Nous recevons uniquement une confirmation technique anonyme de Google indiquant si l'achat a été validé afin de débloquer le contenu dans l'application.</li>
+        </ul>
+
+        <h2>3. Stockage Local & Préférences</h2>
+        <p>
+            Pour améliorer votre expérience utilisateur, l'application utilise le stockage local de votre téléphone (technologie <em>SharedPreferences</em>) uniquement pour :
+        </p>
+        <ul>
+            <li>Mémoriser votre statut "Premium" (pour éviter que vous ayez à payer plusieurs fois ou à restaurer vos achats à chaque lancement).</li>
+            <li>Sauvegarder vos préférences d'affichage simples.</li>
+        </ul>
+        <p>Ces données restent exclusivement sur votre téléphone et sont supprimées si vous désinstallez l'application (sauf l'historique d'achat qui est lié à votre compte Google).</p>
+
+        <h2>4. Permissions demandées</h2>
+        <p>
+            L'application requiert un minimum de permissions pour fonctionner correctement :
+        </p>
+        <ul>
+            <li><strong>Accès Internet :</strong> Nécessaire uniquement pour communiquer avec les serveurs de Google Play afin de valider vos achats ou restaurer vos droits Premium, ainsi que pour charger certains contenus dynamiques si nécessaire.</li>
+            <li><strong>Accès Réseau :</strong> Pour vérifier l'état de la connexion avant de tenter une validation d'achat.</li>
+        </ul>
+
+        <h2>5. Services Tiers</h2>
+        <p>
+            L'application utilise les services officiels de Google pour assurer sa stabilité et sa sécurité :
+        </p>
+        <ul>
+            <li><strong>Google Play Billing Library :</strong> Pour la gestion sécurisée des paiements et des abonnements.</li>
+        </ul>
+
+        <h2>6. Enfants et contenu éducatif</h2>
+        <p>
+            Notre application est un outil éducatif sûr, classé pour tous publics. Elle ne contient aucun contenu violent ou inapproprié. Nous ne collectons sciemment aucune information personnelle auprès d'enfants de moins de 13 ans.
+        </p>
+
+        <h2>7. Modifications de cette politique</h2>
+        <p>
+            Nous pouvons mettre à jour cette politique de confidentialité de temps à autre pour refléter les changements dans nos pratiques ou les exigences légales. Nous vous conseillons de consulter cette page périodiquement.
+        </p>
+
+        <h2>8. Nous contacter</h2>
+        <p>
+            Si vous avez des questions ou des suggestions concernant notre politique de confidentialité, n'hésitez pas à nous contacter :
+        </p>
+
+        <div class="contact-box">
+            <p>Développeur : <strong>SASTOUKADIGITAL</strong></p>
+            <p>Email : <a href="mailto:sastoukadigital@gmail.com">sastoukadigital@gmail.com</a></p>
+            <p>Téléphone : <a href="tel:+212652084735">+212 652 084 735</a></p>
+        </div>
+
+        <p class="update-date">Dernière mise à jour : 29 Novembre 2025</p>
+    </div>
+
+</body>
+</html>
